@@ -2,3 +2,6 @@ out/
 *.class
 .idea/
 *.iml
+db.properties
+.env
+*.jar

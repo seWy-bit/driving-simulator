@@ -1,0 +1,4 @@
+# Пример файла конфигурации подключения к PostgreSQL (скопируйте в db.properties и укажите пароль локально)
+db.url=jdbc:postgresql://localhost:5432/driving_simulator
+db.user=sim_user
+db.password=CHANGE_ME
