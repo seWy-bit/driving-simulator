@@ -1,5 +1,7 @@
 package ru.mirea.simulator.model;
 
+import java.util.Locale;
+
 /**
  * Зафиксированное нарушение правил в ходе контрольного заезда
  * (ассоциативная сущность Session_Violation, разрешающая связь M:N).
@@ -51,8 +53,8 @@ public class SessionViolation {
 
     @Override
     public String toString() {
-        String tStr = timestampOffset != null ? String.format("%.1fs", timestampOffset) : "итог";
-        return String.format("#%d [%s] Код %s (%d б.): %s", 
+        String tStr = timestampOffset != null ? String.format(Locale.US, "%.1fs", timestampOffset) : "итог";
+        return String.format(Locale.US, "#%d [%s] Код %s (%d б.): %s",
                 recordId, tStr, ruleCode, penaltyPoints, ruleDescription);
     }
 }
