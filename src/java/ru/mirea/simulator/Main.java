@@ -233,8 +233,14 @@ public class Main {
 
         @SuppressWarnings("unchecked")
         List<Map<String, Object>> telemRaw = (List<Map<String, Object>>) data.get("raw_telemetry");
+        if (telemRaw == null) {
+            telemRaw = Collections.emptyList();
+        }
         int ptSeq = 0;
         for (Map<String, Object> tMap : telemRaw) {
+            if (tMap == null) {
+                continue;
+            }
             Number pIdxNum = (Number) tMap.get("point_index");
             int ptIdx = (pIdxNum != null) ? pIdxNum.intValue() : ptSeq++;
             session.addRawPoint(new TelemetryPoint(
