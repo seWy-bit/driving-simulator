@@ -38,7 +38,7 @@ def format_table_header(title, width=80):
 
 
 def evaluate_session_results(session_info, student, instructor, exercise, 
-                             sdlp_result, violations, max_allowed_penalty=5):
+                             sdlp_result, violations, penalty_rules=None, max_allowed_penalty=5):
     """
     Процедура агрегации результатов заезда, подсчета баллов и определения итоговой оценки.
     :return: итоговый словарь с результатами протокола
@@ -49,6 +49,16 @@ def evaluate_session_results(session_info, student, instructor, exercise,
     for v in violations:
         total_penalty += v["penalty_points"]
         
+    # Поиск параметров правила 2.1 в загруженном справочнике правил
+    rules_by_code = {r["code"]: r for r in (penalty_rules or [])}
+    sdlp_rule = rules_by_code.get("2.1", {
+        "violation_type_id": 3,
+        "code": "2.1",
+        "penalty_points": 2
+    })
+    sdlp_points = int(sdlp_rule.get("penalty_points", 2))
+    sdlp_vtype_id = int(sdlp_rule.get("violation_type_id", 3))
+
     # Проверка превышения норматива SDLP (> 0.40 м)
     sdlp_threshold = 0.40
     if sdlp_val > sdlp_threshold:
@@ -60,14 +70,14 @@ def evaluate_session_results(session_info, student, instructor, exercise,
             "coord_y": None,
             "zone_id": "SDLP-LIM",
             "zone_name": "Норматив бокового рыскания",
-            "violation_type_id": 3,
+            "violation_type_id": sdlp_vtype_id,
             "rule_code": "2.1",
             "rule_description": f"Превышение порога стабильности полосы (SDLP={sdlp_val} м > {sdlp_threshold} м)",
-            "penalty_points": 2,
+            "penalty_points": sdlp_points,
             "comment": "Нестабильное руление, повышенная амплитуда боковых колебаний автомобиля"
         }
         violations.append(sdlp_violation)
-        total_penalty += 2
+        total_penalty += sdlp_points
         
     is_passed = total_penalty < max_allowed_penalty
     status_str = "СДАНО (ЗАЧЁТ)" if is_passed else "НЕ СДАНО (ПЕРЕСДАЧА)"
@@ -83,6 +93,7 @@ def evaluate_session_results(session_info, student, instructor, exercise,
         "max_deviation_m": max_dev,
         "violations_count": len(violations),
         "total_penalty_points": total_penalty,
+        "max_penalty_points": max_allowed_penalty,
         "status": status_str,
         "is_passed": is_passed,
         "violations_list": violations
@@ -122,7 +133,7 @@ def display_console_report(report):
                 
     print("=" * 80)
     print(f"ИТОГОВЫЙ РЕЗУЛЬТАТ ЗАЕЗДА:")
-    print(f"  Начислено штрафных баллов: {report['total_penalty_points']} (допустимо: < 5)")
+    print(f"  Начислено штрафных баллов: {report['total_penalty_points']} (допустимо: < {report.get('max_penalty_points', 5)})")
     print(f"  РЕШЕНИЕ СИСТЕМЫ:           [{report['status']}]")
     print("=" * 80)
 
@@ -161,6 +172,7 @@ def main():
     # 4. Шаг автоматизации 4: итоговый протокол и оценка
     report = evaluate_session_results(
         session_info, student, instructor, exercise, sdlp_result, detected_violations,
+        penalty_rules=penalty_rules,
         max_allowed_penalty=exercise["max_penalty_points"]
     )
     

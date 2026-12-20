@@ -1,62 +1,62 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0">
   <diagram id="diag_UML_Classes" name="Диаграмма классов">
-    <mxGraphModel dx="2478" dy="1342" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="2478" dy="1480" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2600" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="title_banner" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=5;fontFamily=Helvetica;" value="Диаграмма классов – Программный комплекс контроля заездов на автодроме" vertex="1">
-          <mxGeometry height="30" width="700" x="700" y="20" as="geometry" />
+          <mxGeometry height="30" width="760" x="720" y="15" as="geometry" />
         </mxCell>
         <mxCell id="Main" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="Main" vertex="1">
-          <mxGeometry height="70" width="420" x="110" y="115" as="geometry" />
+          <mxGeometry height="88" width="490" x="60" y="95" as="geometry" />
         </mxCell>
-        <mxCell id="Main_methods" parent="Main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ main(args : String[]) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ displayConsoleReport(summary : SessionSummary) : void&lt;/p&gt;" vertex="1">
-          <mxGeometry height="44" width="420" y="26" as="geometry" />
+        <mxCell id="Main_methods" parent="Main" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ main(args : String[]) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- displayConsoleReport(summary : SessionSummary,&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;maxPenaltyPoints : int) : void&lt;/p&gt;" vertex="1">
+          <mxGeometry height="62" width="490" y="26" as="geometry" />
         </mxCell>
         <mxCell id="SessionEvaluator" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="SessionEvaluator" vertex="1">
-          <mxGeometry height="140" width="480" x="760" y="80" as="geometry" />
+          <mxGeometry height="158" width="510" x="700" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="SessionEvaluator_attrs" parent="SessionEvaluator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- filter : TelemetryFilter&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sdlpCalculator : SdlpCalculator&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- boundaryChecker : BoundaryChecker&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- penaltyRules : Map&lt;String, PenaltyRule&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="80" width="480" y="26" as="geometry" />
+        <mxCell id="SessionEvaluator_attrs" parent="SessionEvaluator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- filter : TelemetryFilter&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sdlpCalculator : SdlpCalculator&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- boundaryChecker : BoundaryChecker&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- rulesMap : Map&amp;lt;String, PenaltyRule&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="510" y="26" as="geometry" />
         </mxCell>
         <mxCell id="SessionEvaluator_sep" parent="SessionEvaluator" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="480" y="106" as="geometry" />
+          <mxGeometry height="8" width="510" y="106" as="geometry" />
         </mxCell>
-        <mxCell id="SessionEvaluator_methods" parent="SessionEvaluator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ evaluate(session : DrivingSession, window : int, maxSdlp : double) : SessionSummary&lt;/p&gt;" vertex="1">
-          <mxGeometry height="26" width="480" y="114" as="geometry" />
+        <mxCell id="SessionEvaluator_methods" parent="SessionEvaluator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ evaluate(session : DrivingSession, filterWindowSize : int,&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;maxAllowedSdlp : double) : SessionSummary&lt;/p&gt;" vertex="1">
+          <mxGeometry height="44" width="510" y="114" as="geometry" />
         </mxCell>
         <mxCell id="TelemetryFilter" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="TelemetryFilter" vertex="1">
-          <mxGeometry height="52" width="320" x="50" y="280" as="geometry" />
+          <mxGeometry height="52" width="470" x="60" y="270" as="geometry" />
         </mxCell>
-        <mxCell id="TelemetryFilter_methods" parent="TelemetryFilter" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ filter(rawPoints : List&lt;TelemetryPoint&gt;, windowSize : int) : List&lt;TelemetryPoint&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="26" width="320" y="26" as="geometry" />
+        <mxCell id="TelemetryFilter_methods" parent="TelemetryFilter" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ filter(rawPoints : List&amp;lt;TelemetryPoint&amp;gt;, windowSize : int) : List&amp;lt;TelemetryPoint&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="26" width="470" y="26" as="geometry" />
         </mxCell>
         <mxCell id="MovingAverageFilter" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="MovingAverageFilter" vertex="1">
-          <mxGeometry height="52" width="350" x="60" y="420" as="geometry" />
+          <mxGeometry height="52" width="470" x="40" y="400" as="geometry" />
         </mxCell>
-        <mxCell id="MovingAverageFilter_methods" parent="MovingAverageFilter" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ filter(rawPoints : List&lt;TelemetryPoint&gt;, windowSize : int) : List&lt;TelemetryPoint&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="26" width="350" y="26" as="geometry" />
+        <mxCell id="MovingAverageFilter_methods" parent="MovingAverageFilter" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ filter(rawPoints : List&amp;lt;TelemetryPoint&amp;gt;, windowSize : int) : List&amp;lt;TelemetryPoint&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="26" width="470" y="26" as="geometry" />
         </mxCell>
         <mxCell id="PassThroughFilter" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="PassThroughFilter" vertex="1">
-          <mxGeometry height="52" width="260" x="310" y="527" as="geometry" />
+          <mxGeometry height="52" width="470" x="110" y="510" as="geometry" />
         </mxCell>
-        <mxCell id="PassThroughFilter_methods" parent="PassThroughFilter" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ filter(rawPoints : List&lt;TelemetryPoint&gt;, windowSize : int) : List&lt;TelemetryPoint&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="26" width="260" y="26" as="geometry" />
+        <mxCell id="PassThroughFilter_methods" parent="PassThroughFilter" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ filter(rawPoints : List&amp;lt;TelemetryPoint&amp;gt;, windowSize : int) : List&amp;lt;TelemetryPoint&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="26" width="470" y="26" as="geometry" />
         </mxCell>
         <mxCell id="SdlpCalculator" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="SdlpCalculator" vertex="1">
-          <mxGeometry height="70" width="350" x="750" y="280" as="geometry" />
+          <mxGeometry height="106" width="490" x="630" y="270" as="geometry" />
         </mxCell>
-        <mxCell id="SdlpCalculator_methods" parent="SdlpCalculator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ calculateSdlp(pts : List&lt;TelemetryPoint&gt;, refLine : List&lt;ReferenceNode&gt;) : SdlpResult&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- getLateralOffset(px : double, py : double, refLine : List&lt;ReferenceNode&gt;) : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="44" width="350" y="26" as="geometry" />
+        <mxCell id="SdlpCalculator_methods" parent="SdlpCalculator" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ calculate(filteredPoints : List&amp;lt;TelemetryPoint&amp;gt;,&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;referenceLine : List&amp;lt;ReferenceNode&amp;gt;) : SdlpResult&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getReferenceLateralOffset(pointX : double, pointY : double,&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;referenceLine : List&amp;lt;ReferenceNode&amp;gt;) : double&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="490" y="26" as="geometry" />
         </mxCell>
         <mxCell id="BoundaryChecker" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="BoundaryChecker" vertex="1">
-          <mxGeometry height="70" width="380" x="1180" y="280" as="geometry" />
+          <mxGeometry height="106" width="520" x="1160" y="270" as="geometry" />
         </mxCell>
-        <mxCell id="BoundaryChecker_methods" parent="BoundaryChecker" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ isPointInPolygon(px : double, py : double, vertices : List&lt;ZoneVertex&gt;) : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ checkViolations(sessionId : int, pts : List&lt;...&gt;, zones : List&lt;...&gt;) : List&lt;SessionViolation&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="44" width="380" y="26" as="geometry" />
+        <mxCell id="BoundaryChecker_methods" parent="BoundaryChecker" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ isPointInPolygon(px : double, py : double, vertices : List&amp;lt;ZoneVertex&amp;gt;) : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ checkViolations(sessionId : int, filteredPoints : List&amp;lt;TelemetryPoint&amp;gt;,&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;forbiddenZones : List&amp;lt;ForbiddenZone&amp;gt;,&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;rulesByCode : Map&amp;lt;String, PenaltyRule&amp;gt;) : List&amp;lt;SessionViolation&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="520" y="26" as="geometry" />
         </mxCell>
         <mxCell id="PenaltyRule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="PenaltyRule" vertex="1">
-          <mxGeometry height="194" width="360" x="1630" y="210" as="geometry" />
+          <mxGeometry height="194" width="360" x="1750" y="190" as="geometry" />
         </mxCell>
         <mxCell id="PenaltyRule_attrs" parent="PenaltyRule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;# violationTypeId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;# code : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;# description : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;# penaltyPoints : int&lt;/p&gt;" vertex="1">
           <mxGeometry height="80" width="360" y="26" as="geometry" />
@@ -68,142 +68,142 @@
           <mxGeometry height="80" width="360" y="114" as="geometry" />
         </mxCell>
         <mxCell id="BoundaryViolationRule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="BoundaryViolationRule" vertex="1">
-          <mxGeometry height="70" width="270" x="1520" y="470" as="geometry" />
+          <mxGeometry height="70" width="270" x="1650" y="465" as="geometry" />
         </mxCell>
         <mxCell id="BoundaryViolationRule_methods" parent="BoundaryViolationRule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ isViolated(contextData : Object) : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ formatDetails(contextData : Object) : String&lt;/p&gt;" vertex="1">
           <mxGeometry height="44" width="270" y="26" as="geometry" />
         </mxCell>
         <mxCell id="LateralDeviationRule" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="LateralDeviationRule" vertex="1">
-          <mxGeometry height="122" width="260" x="1810" y="450" as="geometry" />
+          <mxGeometry height="122" width="270" x="1950" y="450" as="geometry" />
         </mxCell>
         <mxCell id="LateralDeviationRule_attrs" parent="LateralDeviationRule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxAllowedSdlp : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="26" width="260" y="26" as="geometry" />
+          <mxGeometry height="26" width="270" y="26" as="geometry" />
         </mxCell>
         <mxCell id="LateralDeviationRule_sep" parent="LateralDeviationRule" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="260" y="52" as="geometry" />
+          <mxGeometry height="8" width="270" y="52" as="geometry" />
         </mxCell>
         <mxCell id="LateralDeviationRule_methods" parent="LateralDeviationRule" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ isViolated(contextData : Object) : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ formatDetails(contextData : Object) : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getMaxAllowedSdlp() : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="260" y="60" as="geometry" />
+          <mxGeometry height="62" width="270" y="60" as="geometry" />
         </mxCell>
         <mxCell id="DrivingSession" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="DrivingSession" vertex="1">
-          <mxGeometry height="266" width="340" x="450" y="634" as="geometry" />
+          <mxGeometry height="302" width="350" x="450" y="650" as="geometry" />
         </mxCell>
-        <mxCell id="DrivingSession_attrs" parent="DrivingSession" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- student : Student&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- instructor : Instructor&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exercise : Exercise&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- startTime : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vehicleRegNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- rawTelemetry : List&lt;TelemetryPoint&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- violations : List&lt;SessionViolation&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="152" width="340" y="26" as="geometry" />
+        <mxCell id="DrivingSession_attrs" parent="DrivingSession" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- student : Student&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- instructor : Instructor&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exercise : Exercise&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- startTime : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vehicleRegNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- rawTelemetry : List&amp;lt;TelemetryPoint&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- filteredTelemetry : List&amp;lt;TelemetryPoint&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- violations : List&amp;lt;SessionViolation&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="170" width="350" y="26" as="geometry" />
         </mxCell>
         <mxCell id="DrivingSession_sep" parent="DrivingSession" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="340" y="178" as="geometry" />
+          <mxGeometry height="8" width="350" y="196" as="geometry" />
         </mxCell>
-        <mxCell id="DrivingSession_methods" parent="DrivingSession" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addRawPoint(pt : TelemetryPoint) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addViolation(v : SessionViolation) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getRawTelemetry() : List&lt;TelemetryPoint&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getViolations() : List&lt;SessionViolation&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="80" width="340" y="186" as="geometry" />
+        <mxCell id="DrivingSession_methods" parent="DrivingSession" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addRawPoint(pt : TelemetryPoint) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addViolation(v : SessionViolation) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getRawTelemetry() : List&amp;lt;TelemetryPoint&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getViolations() : List&amp;lt;SessionViolation&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ calculateTotalPenalty() : int&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="350" y="204" as="geometry" />
         </mxCell>
         <mxCell id="Exercise" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="Exercise" vertex="1">
-          <mxGeometry height="230" width="380" x="850" y="394" as="geometry" />
+          <mxGeometry height="230" width="380" x="880" y="430" as="geometry" />
         </mxCell>
-        <mxCell id="Exercise_attrs" parent="Exercise" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- title : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxDurationSec : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxPenaltyPoints : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- referenceCenterline : List&lt;ReferenceNode&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- forbiddenZones : List&lt;ForbiddenZone&gt;&lt;/p&gt;" vertex="1">
+        <mxCell id="Exercise_attrs" parent="Exercise" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- title : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxDurationSec : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxPenaltyPoints : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- referenceLine : List&amp;lt;ReferenceNode&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- forbiddenZones : List&amp;lt;ForbiddenZone&amp;gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="116" width="380" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Exercise_sep" parent="Exercise" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry height="8" width="380" y="142" as="geometry" />
         </mxCell>
-        <mxCell id="Exercise_methods" parent="Exercise" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addReferenceNode(x : double, y : double) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addForbiddenZone(zone : ForbiddenZone) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getReferenceCenterline() : List&lt;ReferenceNode&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getForbiddenZones() : List&lt;ForbiddenZone&gt;&lt;/p&gt;" vertex="1">
+        <mxCell id="Exercise_methods" parent="Exercise" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addReferenceNode(x : double, y : double) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addForbiddenZone(zone : ForbiddenZone) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getReferenceLine() : List&amp;lt;ReferenceNode&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getForbiddenZones() : List&amp;lt;ForbiddenZone&amp;gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="80" width="380" y="150" as="geometry" />
         </mxCell>
         <mxCell id="SessionSummary" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="SessionSummary" vertex="1">
-          <mxGeometry height="320" width="290" x="1700" y="660" as="geometry" />
+          <mxGeometry height="320" width="310" x="1750" y="660" as="geometry" />
         </mxCell>
-        <mxCell id="SessionSummary_attrs" parent="SessionSummary" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- studentName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- instructorName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vehicleRegNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseTitle : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sdlpMetric : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- meanDeviation : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxDeviation : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- totalPenaltyPoints : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- isPassed : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- violations : List&lt;SessionViolation&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="206" width="290" y="26" as="geometry" />
+        <mxCell id="SessionSummary_attrs" parent="SessionSummary" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- studentName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- instructorName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vehicleRegNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseTitle : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sdlpMetric : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- meanDeviation : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- maxDeviation : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- totalPenaltyPoints : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- isPassed : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- violations : List&amp;lt;SessionViolation&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="206" width="310" y="26" as="geometry" />
         </mxCell>
         <mxCell id="SessionSummary_sep" parent="SessionSummary" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="290" y="232" as="geometry" />
+          <mxGeometry height="8" width="310" y="232" as="geometry" />
         </mxCell>
         <mxCell id="SessionSummary_methods" parent="SessionSummary" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getSdlpMetric() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getTotalPenaltyPoints() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ isPassed() : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getStatusString() : String&lt;/p&gt;" vertex="1">
-          <mxGeometry height="80" width="290" y="240" as="geometry" />
+          <mxGeometry height="80" width="310" y="240" as="geometry" />
         </mxCell>
         <mxCell id="Student" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="Student" vertex="1">
-          <mxGeometry height="212" width="230" x="100" y="962" as="geometry" />
+          <mxGeometry height="212" width="240" x="60" y="980" as="geometry" />
         </mxCell>
         <mxCell id="Student_attrs" parent="Student" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- studentId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- fullName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- passportData : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- category : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- phoneNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- medicalCertNumber : String&lt;/p&gt;" vertex="1">
-          <mxGeometry height="116" width="230" y="26" as="geometry" />
+          <mxGeometry height="116" width="240" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Student_sep" parent="Student" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="230" y="142" as="geometry" />
+          <mxGeometry height="8" width="240" y="142" as="geometry" />
         </mxCell>
         <mxCell id="Student_methods" parent="Student" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getStudentId() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getFullName() : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCategory() : String&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="230" y="150" as="geometry" />
+          <mxGeometry height="62" width="240" y="150" as="geometry" />
         </mxCell>
         <mxCell id="Instructor" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="Instructor" vertex="1">
-          <mxGeometry height="194" width="270" x="250" y="1250" as="geometry" />
+          <mxGeometry height="230" width="290" x="120" y="1310" as="geometry" />
         </mxCell>
-        <mxCell id="Instructor_attrs" parent="Instructor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- instructorId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- fullName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- licenseNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- phoneNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- categories : List&lt;String&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="98" width="270" y="26" as="geometry" />
+        <mxCell id="Instructor_attrs" parent="Instructor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- instructorId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- fullName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- licenseNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- phoneNumber : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- categories : Set&amp;lt;String&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="290" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Instructor_sep" parent="Instructor" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="270" y="124" as="geometry" />
+          <mxGeometry height="8" width="290" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="Instructor_methods" parent="Instructor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getInstructorId() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getFullName() : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addCategory(cat : String) : void&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="270" y="132" as="geometry" />
+        <mxCell id="Instructor_methods" parent="Instructor" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getInstructorId() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getFullName() : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addCategory(category : String) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ hasCategory(category : String) : boolean&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCategories() : Set&amp;lt;String&amp;gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="290" y="132" as="geometry" />
         </mxCell>
         <mxCell id="TelemetryPoint" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="TelemetryPoint" vertex="1">
-          <mxGeometry height="248" width="230" x="420" y="980" as="geometry" />
+          <mxGeometry height="248" width="240" x="450" y="1030" as="geometry" />
         </mxCell>
         <mxCell id="TelemetryPoint_attrs" parent="TelemetryPoint" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- pointIndex : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- timestampSec : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- speedKmh : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- steeringAngleDeg : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="134" width="230" y="26" as="geometry" />
+          <mxGeometry height="134" width="240" y="26" as="geometry" />
         </mxCell>
         <mxCell id="TelemetryPoint_sep" parent="TelemetryPoint" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="230" y="160" as="geometry" />
+          <mxGeometry height="8" width="240" y="160" as="geometry" />
         </mxCell>
         <mxCell id="TelemetryPoint_methods" parent="TelemetryPoint" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordX() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordY() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getTimestampSec() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getSpeedKmh() : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="80" width="230" y="168" as="geometry" />
+          <mxGeometry height="80" width="240" y="168" as="geometry" />
         </mxCell>
         <mxCell id="SessionViolation" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="SessionViolation" vertex="1">
-          <mxGeometry height="302" width="250" x="780" y="980" as="geometry" />
+          <mxGeometry height="320" width="260" x="790" y="1030" as="geometry" />
         </mxCell>
-        <mxCell id="SessionViolation_attrs" parent="SessionViolation" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- incidentNumber : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- violationTypeId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- ruleCode : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- ruleDescription : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- penaltyPoints : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- timestampOffset : Double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : Double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : Double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- zoneId : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- comment : String&lt;/p&gt;" vertex="1">
-          <mxGeometry height="206" width="250" y="26" as="geometry" />
+        <mxCell id="SessionViolation_attrs" parent="SessionViolation" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- sessionId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- recordId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- violationTypeId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- ruleCode : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- ruleDescription : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- penaltyPoints : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- timestampOffset : Double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : Double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : Double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- zoneId : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- zoneName : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- comment : String&lt;/p&gt;" vertex="1">
+          <mxGeometry height="224" width="260" y="26" as="geometry" />
         </mxCell>
         <mxCell id="SessionViolation_sep" parent="SessionViolation" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="250" y="232" as="geometry" />
+          <mxGeometry height="8" width="260" y="250" as="geometry" />
         </mxCell>
         <mxCell id="SessionViolation_methods" parent="SessionViolation" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getPenaltyPoints() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getRuleCode() : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getRuleDescription() : String&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="250" y="240" as="geometry" />
+          <mxGeometry height="62" width="260" y="258" as="geometry" />
         </mxCell>
         <mxCell id="ReferenceNode" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="ReferenceNode" vertex="1">
-          <mxGeometry height="158" width="190" x="880" y="700" as="geometry" />
+          <mxGeometry height="194" width="210" x="880" y="730" as="geometry" />
         </mxCell>
-        <mxCell id="ReferenceNode_attrs" parent="ReferenceNode" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- orderIndex : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="190" y="26" as="geometry" />
+        <mxCell id="ReferenceNode_attrs" parent="ReferenceNode" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- nodeIndex : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : double&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="210" y="26" as="geometry" />
         </mxCell>
         <mxCell id="ReferenceNode_sep" parent="ReferenceNode" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="190" y="88" as="geometry" />
+          <mxGeometry height="8" width="210" y="106" as="geometry" />
         </mxCell>
-        <mxCell id="ReferenceNode_methods" parent="ReferenceNode" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getOrderIndex() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordX() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordY() : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="190" y="96" as="geometry" />
+        <mxCell id="ReferenceNode_methods" parent="ReferenceNode" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getExerciseId() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getNodeIndex() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordX() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordY() : double&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="210" y="114" as="geometry" />
         </mxCell>
         <mxCell id="ForbiddenZone" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="ForbiddenZone" vertex="1">
-          <mxGeometry height="176" width="330" x="1150" y="700" as="geometry" />
+          <mxGeometry height="176" width="330" x="1150" y="730" as="geometry" />
         </mxCell>
-        <mxCell id="ForbiddenZone_attrs" parent="ForbiddenZone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- zoneId : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- ruleCode : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- name : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vertices : List&lt;ZoneVertex&gt;&lt;/p&gt;" vertex="1">
+        <mxCell id="ForbiddenZone_attrs" parent="ForbiddenZone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- zoneId : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- exerciseId : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- ruleCode : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- name : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vertices : List&amp;lt;ZoneVertex&amp;gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="98" width="330" y="26" as="geometry" />
         </mxCell>
         <mxCell id="ForbiddenZone_sep" parent="ForbiddenZone" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
           <mxGeometry height="8" width="330" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="ForbiddenZone_methods" parent="ForbiddenZone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addVertex(x : double, y : double) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getVertices() : List&lt;ZoneVertex&gt;&lt;/p&gt;" vertex="1">
+        <mxCell id="ForbiddenZone_methods" parent="ForbiddenZone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ addVertex(x : double, y : double) : void&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getVertices() : List&amp;lt;ZoneVertex&amp;gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="44" width="330" y="132" as="geometry" />
         </mxCell>
         <mxCell id="ZoneVertex" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Helvetica;fontSize=12;" value="ZoneVertex" vertex="1">
-          <mxGeometry height="158" width="200" x="1430" y="900" as="geometry" />
+          <mxGeometry height="194" width="210" x="1440" y="950" as="geometry" />
         </mxCell>
-        <mxCell id="ZoneVertex_attrs" parent="ZoneVertex" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vertexOrder : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="200" y="26" as="geometry" />
+        <mxCell id="ZoneVertex_attrs" parent="ZoneVertex" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- zoneId : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- vertexIndex : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordX : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;- coordY : double&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="210" y="26" as="geometry" />
         </mxCell>
         <mxCell id="ZoneVertex_sep" parent="ZoneVertex" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="8" width="200" y="88" as="geometry" />
+          <mxGeometry height="8" width="210" y="106" as="geometry" />
         </mxCell>
-        <mxCell id="ZoneVertex_methods" parent="ZoneVertex" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getVertexOrder() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordX() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordY() : double&lt;/p&gt;" vertex="1">
-          <mxGeometry height="62" width="200" y="96" as="geometry" />
+        <mxCell id="ZoneVertex_methods" parent="ZoneVertex" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontFamily=Helvetica;fontSize=11;" value="&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getZoneId() : String&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getVertexIndex() : int&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordX() : double&lt;/p&gt;&lt;p style=&quot;margin:0px;line-height:18px;&quot;&gt;+ getCoordY() : double&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="210" y="114" as="geometry" />
         </mxCell>
         <mxCell id="e_main_eval" edge="1" parent="1" source="Main" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=11;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;strokeWidth=1.2;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" target="SessionEvaluator" value="Вызывает">
           <mxGeometry relative="1" as="geometry" />
@@ -226,25 +226,25 @@
         <mxCell id="e_eval_rule" edge="1" parent="1" source="SessionEvaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=11;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;strokeWidth=1.2;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" target="PenaltyRule" value="Оценивает по">
           <mxGeometry relative="1" x="0.2893" as="geometry">
             <Array as="points">
-              <mxPoint x="1240" y="180" />
-              <mxPoint x="1810" y="180" />
+              <mxPoint x="1210" y="180" />
+              <mxPoint x="1930" y="180" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="e_eval_sess" edge="1" parent="1" source="SessionEvaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=11;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;strokeWidth=1.2;exitX=0.2;exitY=1.0;exitDx=0;exitDy=0;entryX=0.4;entryY=0.0;entryDx=0;entryDy=0;" target="DrivingSession" value="Обрабатывает">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="856" y="240" />
-              <mxPoint x="586" y="240" />
+              <mxPoint x="802" y="240" />
+              <mxPoint x="590" y="240" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="e_eval_sum" edge="1" parent="1" source="SessionEvaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=11;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;strokeWidth=1.2;exitX=1.0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="SessionSummary" value="Формирует">
           <mxGeometry relative="1" x="0.0809" as="geometry">
             <Array as="points">
-              <mxPoint x="1240" y="160" />
-              <mxPoint x="2100" y="160" />
-              <mxPoint x="2100" y="740" />
+              <mxPoint x="1210" y="160" />
+              <mxPoint x="2250" y="160" />
+              <mxPoint x="2250" y="740" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -324,8 +324,8 @@
         <mxCell id="e_sess_viol" edge="1" parent="1" source="DrivingSession" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=11;strokeColor=#000000;startArrow=diamond;startFill=1;endArrow=none;strokeWidth=1.5;exitX=0.8;exitY=1.0;exitDx=0;exitDy=0;entryX=0.3;entryY=0.0;entryDx=0;entryDy=0;" target="SessionViolation" value="Фиксирует">
           <mxGeometry relative="1" x="-0.2019" as="geometry">
             <Array as="points">
-              <mxPoint x="722" y="920" />
-              <mxPoint x="855" y="920" />
+              <mxPoint x="730" y="960" />
+              <mxPoint x="868" y="960" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -355,7 +355,7 @@
         <mxCell id="e_ex_fz" edge="1" parent="1" source="Exercise" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=11;strokeColor=#000000;startArrow=diamond;startFill=1;endArrow=none;strokeWidth=1.5;exitX=0.9;exitY=1.0;exitDx=0;exitDy=0;entryX=0.4;entryY=0.0;entryDx=0;entryDy=0;" target="ForbiddenZone" value="Ограничивается">
           <mxGeometry relative="1" x="0.1402" as="geometry">
             <Array as="points">
-              <mxPoint x="1192" y="660" />
+              <mxPoint x="1222" y="660" />
               <mxPoint x="1282" y="660" />
             </Array>
           </mxGeometry>
@@ -386,7 +386,7 @@
             <Array as="points">
               <mxPoint x="1660" y="948" />
               <mxPoint x="1660" y="1140" />
-              <mxPoint x="1030" y="1140" />
+              <mxPoint x="1050" y="1140" />
             </Array>
           </mxGeometry>
         </mxCell>
