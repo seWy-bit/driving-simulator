@@ -1,3 +1,10 @@
+﻿d03c000 2026-12-20 17:13:32 +0300 Петров Дмитрий Константинович docs(uml): update rendered classes.png after diagram alignment
+c3fc83e 2026-12-20 16:54:30 +0300 Петров Дмитрий Константинович docs(review): update review.md with verifiable commit hashes
+9e86fea 2026-12-20 16:54:16 +0300 Петров Дмитрий Константинович fix(boundary): guard activeZoneIncidents deduplication against null collections (review #3)
+97ddc77 2026-12-20 16:54:16 +0300 Петров Дмитрий Константинович fix(locale): enforce Locale.US in model decimal formatting (review #2)
+057b3a0 2026-12-20 16:54:16 +0300 Петров Дмитрий Константинович fix(json): guard null raw_telemetry and missing point_index fallback in Main (review #1)
+59ce266 2026-12-20 16:53:25 +0300 Петров Дмитрий Константинович fix(kt3): read rule 2.1 penalty from test_data in main.py and align classes.drawio with Java
+ab2f369 2026-12-14 11:40:00 +0300 Петров Дмитрий Константинович docs(vcs): update git_log.txt for KT4
 69352e3 2026-12-14 11:40:00 +0300 Петров Дмитрий Константинович docs(vcs): update git_log.txt for KT4
 fb156f5 2026-12-13 21:45:00 +0300 Петров Дмитрий Константинович fix(core): fix dynamic penalty threshold, Locale.US formatting and update README
 e00e59c 2026-12-10 18:15:00 +0300 Петров Дмитрий Константинович test(db): add integration test suite SimulatorDbTestSuite and test protocol
