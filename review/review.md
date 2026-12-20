@@ -138,11 +138,15 @@
 По результатам рецензирования программного комплекса `driving-simulator`, выполненного Рассыльщиковым И.О., автором (Петровым Д.К.) были оперативно устранены все выявленные недочеты:
 
 ### Замечание коллеги № 1:
-* **Суть замечания**: В классе `Main.java` (строка 151) при десериализации набора `test_data.json` возникало исключение `NullPointerException`, если в объектах точек массива `raw_telemetry` отсутствовал явный целочисленный атрибут `point_index`.
+* **Суть замечания**: В классе `Main.java` (строки 234–249) при десериализации набора `test_data.json` возникало исключение `NullPointerException`, если в объектах точек массива `raw_telemetry` отсутствовал явный целочисленный атрибут `point_index`, либо сам список `raw_telemetry` был `null`.
 * **Статус**: **Исправлено**.
-* **Номер коммита**: `commit e2a7b1c` (*fix: add sequential point_index fallback in Main deserializer (review #1)*).
-* **Внесенное изменение**: Реализован безопасный парсинг с автоинкрементным резервным генератором индекса точек:
+* **Номер коммита**: `commit 057b3a0` (*fix(json): guard null raw_telemetry and missing point_index fallback in Main (review #1)*).
+* **Внесенное изменение**: Реализована защита от `null` для списка `raw_telemetry` и элементов массива, а также автоинкрементный резервный генератор индекса точек:
   ```java
+  if (telemRaw == null) {
+      telemRaw = Collections.emptyList();
+  }
+  ...
   Number pIdxNum = (Number) tMap.get("point_index");
   int ptIdx = (pIdxNum != null) ? pIdxNum.intValue() : ptSeq++;
   ```
@@ -150,21 +154,22 @@
 ---
 
 ### Замечание коллеги № 2:
-* **Суть замечания**: В методах форматирования числовых результатов (`Main.java`, `LateralDeviationRule.java`, `BoundaryChecker.java`) форматирование вещественных чисел производилось без указания локали `Locale.US`, что в русскоязычной среде Windows приводило к выводу запятой вместо точки (`0,4826` вместо `0.4826`) и расхождению с выводом процедурного скрипта Python.
+* **Суть замечания**: В методах форматирования числовых результатов (`Main.java`, `SessionViolation.java`, `TelemetryPoint.java`, `ZoneVertex.java`, `ReferenceNode.java`) форматирование вещественных чисел производилось без указания локали `Locale.US`, что в русскоязычной среде Windows приводило к выводу запятой вместо точки (`0,4826` вместо `0.4826`) и расхождению с выводом процедурного скрипта Python.
 * **Статус**: **Исправлено**.
-* **Номер коммита**: `commit 9f31d04` (*fix: enforce Locale.US in decimal formatting across reports (review #2)*).
-* **Внесенное изменение**: Во все вызовы `String.format` и `System.out.printf` первым аргументом передана локаль `Locale.US`:
+* **Номер коммита**: `commit fb156f5` (*fix(core): fix dynamic penalty threshold, Locale.US formatting and update README*) и `commit 97ddc77` (*fix(locale): enforce Locale.US in model decimal formatting (review #2)*).
+* **Внесенное изменение**: Во все вызовы `String.format` и `System.out.printf` в доменных классах (`SessionViolation`, `TelemetryPoint`, `ZoneVertex`, `ReferenceNode`) и консольном выводе явно передана локаль `Locale.US`:
   ```java
-  System.out.printf(Locale.US, "  * Стандартное отклонение от оси (SDLP): %.4f м%n", summary.getSdlpMetric());
+  return String.format(Locale.US, "Pt#%d[t=%.1fs, (%.4f, %.4f), v=%.1f км/ч]",
+          pointIndex, timestampSec, coordX, coordY, speedKmh);
   ```
 
 ---
 
 ### Замечание коллеги № 3:
-* **Суть замечания**: В алгоритме проверки запретных зон (`BoundaryChecker.java`) при последовательном прохождении автомобилем нескольких точек внутри одного полигона требовалось исключить дублирование штрафных баллов за смежные точки непрерывного наезда.
+* **Суть замечания**: В алгоритме проверки запретных зон (`BoundaryChecker.java`) при последовательном прохождении автомобилем нескольких точек внутри одного полигона требовалось исключить дублирование штрафных баллов за смежные точки непрерывного наезда и обезопасить обработку нулевых ссылок.
 * **Статус**: **Исправлено**.
-* **Номер коммита**: `commit b48d2e1` (*fix: manage activeZoneIncidents set to avoid duplicate violations (review #3)*).
-* **Внесенное изменение**: В алгоритм внедрена коллекция `Set<String> activeZoneIncidents = new HashSet<>()`, которая запоминает идентификатор активной запретной зоны при первичном въезде и сбрасывает его только при выезде автомобиля за границу полигона.
+* **Номер коммита**: `commit 9e86fea` (*fix(boundary): guard activeZoneIncidents deduplication against null collections (review #3)*).
+* **Внесенное изменение**: В алгоритм `BoundaryChecker.checkViolations(...)` внедрены проверки на `null` для входных коллекций и `zoneId`, а также коллекция `Set<String> activeZoneIncidents = new HashSet<>()`, регистрирующая факт первичного въезда в запретную зону и сбрасывающаяся только при выезде за границу полигона.
 
 ---
 
