@@ -48,6 +48,10 @@ public class BoundaryChecker {
                                                  List<ForbiddenZone> forbiddenZones,
                                                  Map<String, PenaltyRule> rulesByCode) {
         List<SessionViolation> violations = new ArrayList<>();
+        if (filteredPoints == null || forbiddenZones == null) {
+            return violations;
+        }
+        Map<String, PenaltyRule> safeRules = (rulesByCode != null) ? rulesByCode : Collections.emptyMap();
         Set<String> activeZoneIncidents = new HashSet<>();
 
         for (int pointIdx = 0; pointIdx < filteredPoints.size(); pointIdx++) {
@@ -58,12 +62,15 @@ public class BoundaryChecker {
 
             for (ForbiddenZone zone : forbiddenZones) {
                 String zoneId = zone.getZoneId();
+                if (zoneId == null) {
+                    continue;
+                }
                 boolean pointInside = isPointInPolygon(px, py, zone.getVertices());
 
                 if (pointInside) {
                     if (!activeZoneIncidents.contains(zoneId)) {
                         String ruleCode = zone.getRuleCode();
-                        PenaltyRule rule = rulesByCode.get(ruleCode);
+                        PenaltyRule rule = safeRules.get(ruleCode);
 
                         int vTypeId = (rule != null) ? rule.getViolationTypeId() : 99;
                         String desc = (rule != null) ? rule.getDescription() : "Неидентифицированное нарушение границ";
