@@ -1,5 +1,7 @@
 package ru.mirea.simulator.model;
 
+import java.util.Locale;
+
 /**
  * Вершина замкнутого полигона запретной зоны (сущность Zone_Vertex).
  */
@@ -23,6 +25,6 @@ public class ZoneVertex {
 
     @Override
     public String toString() {
-        return String.format("V%d(%.2f, %.2f)", vertexIndex, coordX, coordY);
+        return String.format(Locale.US, "V%d(%.2f, %.2f)", vertexIndex, coordX, coordY);
     }
 }

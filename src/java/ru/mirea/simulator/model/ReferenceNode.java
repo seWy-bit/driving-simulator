@@ -1,5 +1,7 @@
 package ru.mirea.simulator.model;
 
+import java.util.Locale;
+
 /**
  * Узел осевой линии упражнения (сущность Reference_Node).
  */
@@ -23,6 +25,6 @@ public class ReferenceNode {
 
     @Override
     public String toString() {
-        return String.format("[%d: (%.2f, %.2f)]", nodeIndex, coordX, coordY);
+        return String.format(Locale.US, "[%d: (%.2f, %.2f)]", nodeIndex, coordX, coordY);
     }
 }

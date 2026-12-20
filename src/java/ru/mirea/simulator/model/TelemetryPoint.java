@@ -1,5 +1,7 @@
 package ru.mirea.simulator.model;
 
+import java.util.Locale;
+
 /**
  * Дискретный отсчет телеметрии заезда (сущность Telemetry_Point).
  */
@@ -51,7 +53,7 @@ public class TelemetryPoint {
 
     @Override
     public String toString() {
-        return String.format("Pt#%d[t=%.1fs, (%.4f, %.4f), v=%.1f км/ч]", 
+        return String.format(Locale.US, "Pt#%d[t=%.1fs, (%.4f, %.4f), v=%.1f км/ч]",
                 pointIndex, timestampSec, coordX, coordY, speedKmh);
     }
 }
